@@ -5,6 +5,8 @@
 > **Professor Orientador:** Prof. Wallace Rodrigues de Santana  
 > **Alinhamento Estratégico:** Objetivo de Desenvolvimento Sustentável 6 (ODS 6 — Água Limpa e Saneamento) | **Meta 6.4**
 
+Link do video no youtube: https://youtu.be/8cp21qH2cEA?si=egKKynS7ING522aR
+
 ---
 
 ## Sumário
@@ -35,6 +37,7 @@
 | **Professor Orientador** | Prof. Wallace Rodrigues de Santana |
 | **Curso / Disciplina** | Objetos Inteligentes Conectados — Universidade Presbiteriana Mackenzie |
 | **Domínio da Aplicação** | Saneamento, Automação Predial/Industrial, Telemetria Hídrica e Eficiência Energética |
+
 
 ---
 
