@@ -7,6 +7,12 @@
 
 Link do video no youtube: https://youtu.be/8cp21qH2cEA?si=egKKynS7ING522aR
 
+Link dos Dispositivos:
+Dispositivo 1: https://wokwi.com/projects/461772096672519169
+
+Dispositivo 2: 
+https://wokwi.com/projects/482803706679878657
+
 ---
 
 ## Sumário
